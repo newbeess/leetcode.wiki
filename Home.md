@@ -1,4 +1,12 @@
-
-
-#### 题型
-1、[字符串(string)](https://github.com/newbeess/leetcode/wiki/string)
+1. 基础知识
+> JVM
+2. 数据结构
+> Java基本的API和底层实现
+ - Array/String
+ - List
+ - Stack
+ - Queue
+ - Deque
+ - Map
+ - Set
+ - Heap
